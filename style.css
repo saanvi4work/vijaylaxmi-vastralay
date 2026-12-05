@@ -265,7 +265,7 @@ h1, h2, h3, .brand-title {
 
 .arch-section {
     position: relative;
-    background: url('arch-bg.jpeg') center/cover no-repeat;
+    background: url('arch-bg.jpg') center/cover no-repeat;
     padding: 80px 0;
     color: var(--white);
     overflow: hidden;
